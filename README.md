@@ -1,4 +1,4 @@
 # singlepageapp
 My Information
-this is my my personal Information
+this is my personal Information 
 
